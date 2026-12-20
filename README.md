@@ -14,9 +14,9 @@
 
 ## Features
 
-- **Discord-native link shortening** — shorten URLs directly inside Discord servers
-- **Modular layout** — split across `commands/`, `events/`, and `validations/`
-- **Validation guards** — checks URLs, arguments, or permissions before executing handlers
+- **Discord-native link shortening**: shorten URLs directly inside Discord servers
+- **Modular layout**: split across `commands/`, `events/`, and `validations/`
+- **Validation guards**: checks URLs, arguments, or permissions before executing handlers
 <!-- TODO: List specific features such as custom slugs, expiry, click stats, or ephemeral replies. -->
 
 ## Project Structure
